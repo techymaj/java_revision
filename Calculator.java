@@ -1,21 +1,22 @@
 /**
  * Question 2 — The Calculator
-
-Write a program that accepts two numbers and performs addition, subtraction, multiplication, division and modulus operations.
-
-Guiding questions:
-1. What are arithmetic operators?
-2. What happens when you divide two integers?
-3. What is type casting?
-4. What is operator precedence?
-5. What happens when the second number is zero?
+ *
+ * Write a program that accepts two numbers and performs addition, subtraction,
+ * multiplication, division and modulus operations.
+ *
+ * Guiding questions:
+ * 1. What are arithmetic operators?
+ * 2. What happens when you divide two integers?
+ * 3. What is type casting?
+ * 4. What is operator precedence?
+ * 5. What happens when the second number is zero?
+ *
  * Calculator
  */
-
 import java.util.Scanner;
 
 public class Calculator {
-    
+
     public static void main(String[] args) {
         int num1;
         int num2;
@@ -45,6 +46,5 @@ public class Calculator {
         System.out.println("Multiplication: " + multiplication);
         System.out.println("Division: " + division); // 0
         System.out.println("Modulus: " + modulus); // 4
-
     }
 }

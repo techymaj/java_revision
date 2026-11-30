@@ -1,15 +1,15 @@
 /**
  * Question 4 — Multiplication Table
-
-Write a program that accepts an integer and generates its multiplication table from 1 to 12.
+ *
+ * Write a program that accepts an integer and generates its multiplication table
+ * from 1 to 12.
+ *
  * MultiplicationTable
  */
-
-import java.util.InputMismatchException;
 import java.util.Scanner;
 
 public class MultiplicationTable {
-    
+
     public static void main(String[] args) {
 
         Scanner input = new Scanner(System.in);

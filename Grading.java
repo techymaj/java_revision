@@ -1,19 +1,17 @@
 /**
  * Question 3 — Student Grading System
-
-Write a program that accepts a student's mark and determines their grade.
+ *
+ * Write a program that accepts a student's mark and determines their grade.
  */
-
 import java.util.Scanner;
 
 public class Grading {
 
     public static void main(String[] args) {
 
-        
         Scanner input = new Scanner(System.in);
         int[] marks = new int[3];
-        
+
         System.out.println("Enter 3 marks");
 
         System.out.println("Enter first mark");
@@ -27,13 +25,13 @@ public class Grading {
 
         // Grading object = new Grading(); // creating an Object/instance
 
-        for (int index = 0; index < marks.length; index++ ) {
+        for (int index = 0; index < marks.length; index++) {
             gradeMe(marks[index]);
         }
     }
 
     // static method
-    public static void gradeMe(int mark) { // static 
+    public static void gradeMe(int mark) { // static
         if (mark > 79) {
             System.out.println(mark + " is an A");
         } else if (mark > 74) {

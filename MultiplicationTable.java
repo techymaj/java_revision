@@ -6,6 +6,7 @@
  *
  * MultiplicationTable
  */
+import java.util.InputMismatchException;
 import java.util.Scanner;
 
 public class MultiplicationTable {
@@ -16,13 +17,14 @@ public class MultiplicationTable {
 
         System.out.print("Enter a number: ");
 
-        String numberString = input.nextLine();
+        String numberString = input.nextLine(); // 2, f
 
         int number = 0;
 
         try {
-            number = Integer.parseInt(numberString);
-        } catch (NumberFormatException ime) {
+            number = Integer.parseInt(numberString); // int, boolean, double, wrapper classes
+        } catch (Exception e) {
+            System.out.println(e.getMessage());
             System.out.println("I cannot convert that!");
         }
 
